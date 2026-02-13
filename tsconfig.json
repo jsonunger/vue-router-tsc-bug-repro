@@ -1,0 +1,33 @@
+{
+  "exclude": ["node_modules", "**/dist/**"],
+  "compilerOptions": {
+    "checkJs": true,
+    "baseUrl": ".",
+    "rootDir": ".",
+    "jsx": "preserve",
+    "jsxImportSource": "vue",
+    "module": "ESnext",
+    "moduleResolution": "bundler",
+    "target": "esnext",
+    "useDefineForClassFields": true,
+    "strict": true,
+    "resolveJsonModule": true,
+    "esModuleInterop": true,
+    "paths": {
+      "@/*": ["./src/*"]
+    },
+    "types": ["vite/client"],
+    "lib": ["esnext", "dom", "dom.iterable", "scripthost"],
+    "skipLibCheck": true,
+    "strictNullChecks": true,
+    "preserveSymlinks": true,
+    "noErrorTruncation": true,
+    "noEmit": true
+  },
+  "vueCompilerOptions": {
+    "plugins": [
+      "vue-router/volar/sfc-typed-router",
+      "vue-router/volar/sfc-route-blocks"
+    ]
+  }
+}
